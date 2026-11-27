@@ -28,6 +28,23 @@ I welcome collaborations on LLM belief and trustworthy AI. Please contact me at 
 <div class="publication-card">
   <div class="card-content">
     <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2510.18866">LightMem: Lightweight and Efficient Memory-Augmented Generation</a></div>
+      <div class="card-meta">
+        <span class="card-meta-icons">
+          <a href="https://arxiv.org/abs/2510.18866" class="card-meta-icon" title="Paper"><i class="fas fa-file-pdf"></i></a>
+          <a href="https://github.com/zjunlp/LightMem" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
+        </span>
+        <span>ICLR 2026</span>
+      </div>
+      <div class="card-authors">Jizhan Fang, Xinle Deng, <strong>Haoming Xu</strong>, Ziyan Jiang, Yuqi Tang, Ziwen Xu, Shumin Deng, Yunzhi Yao, Mengru Wang, Shuofei Qiao, Huajun Chen, Ningyu Zhang</div>
+      <div class="card-description">A lightweight and efficient memory-augmented generation framework for large language models.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
       <div class="card-title"><a href="https://arxiv.org/abs/2605.30219">When Should Models Change Their Minds? Contextual Belief Management in LLMs</a></div>
       <div class="card-meta"><span>EMNLP 2026 Main</span></div>
       <div class="card-authors"><strong>Haoming Xu</strong>, Weihong Xu, Zongrui Li, Mengru Wang, Yunzhi Yao, Chiyu Wu, Jin Shang, Yu Gong, Shumin Deng</div>
@@ -64,7 +81,101 @@ I welcome collaborations on LLM belief and trustworthy AI. Please contact me at 
   </div>
 </div>
 
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2610.20399">Cortex: Consolidating Context into Parametric Memory</a></div>
+      <div class="card-meta"><span>arXiv 2026</span></div>
+      <div class="card-authors">Jintian Zhang, Feng He, Xinnian Liang, Ziwen Xu, <strong>Haoming Xu</strong>, Haojing Huang, Shuangzhi Wu, Ningyu Zhang</div>
+      <div class="card-description">Consolidates context-dependent capabilities into model parameters while retaining unrelated capabilities.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2608.20202">MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use</a></div>
+      <div class="card-meta"><span>arXiv 2026</span></div>
+      <div class="card-authors">Mengru Wang, Haozhe Luo, Zhenqian Xu, Zhixiang Cui, <strong>Haoming Xu</strong>, Qu Yang, Jizhan Fang, Junfeng Fang, Ningyu Zhang</div>
+      <div class="card-description">Evaluates how retrieved memories can distort reasoning and beliefs.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2608.12036">Mechanist: AI as a Scientific Instrument for Discovering the Mechanisms of Intelligence</a></div>
+      <div class="card-meta"><span>arXiv 2026</span></div>
+      <div class="card-authors">Mengru Wang, Junfeng Fang, Shuofei Qiao, Zhenqian Xu, <strong>Haoming Xu</strong>, Haoxiong Wang, Shumin Deng, Linyi Yang, Xin Xu, Yunzhi Yao, Dan Zhang, Fei Shen, Zhixiang Cui, Buqiang Xu, Haozhe Luo, Yunxiang Wei, Ningyu Zhang, Julian McAuley, Tat Seng Chua, Huajun Chen</div>
+      <div class="card-description">An agentic research system for investigating mechanisms underlying AI intelligence.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://aclanthology.org/2026.emnlp-main.584/">LongDS-Bench: On the Failure of Long-Horizon Agentic Data Analysis</a></div>
+      <div class="card-meta"><span>EMNLP 2026 Main</span></div>
+      <div class="card-authors">Kewei Xu, Xiaoben Lu, Shuofei Qiao, Zihan Ding, <strong>Haoming Xu</strong>, Lei Liang, Ningyu Zhang</div>
+      <div class="card-description">Evaluates agents’ ability to maintain and update analytical states across long data-analysis tasks.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://aclanthology.org/2026.acl-long.1443/">How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities</a></div>
+      <div class="card-meta"><span>ACL 2026 Main</span></div>
+      <div class="card-authors">Ziwen Xu, Kewei Xu, <strong>Haoming Xu</strong>, Haiwen Hong, Longtao Huang, Hui Xue, Ningyu Zhang, Yongliang Shen, Guozhou Zheng, Huajun Chen, Shumin Deng</div>
+      <div class="card-description">A hierarchical evaluation of LLM controllability across language features, sentiment, and personality.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://openreview.net/forum?id=w5I11HrMgJ">MobileMem: Evaluating Long-Horizon Memory for Language Agents in Real-World Mobile Environments</a></div>
+      <div class="card-meta"><span>ICLR 2026 Workshop on Lifelong Agents</span></div>
+      <div class="card-authors">Xinle Deng, Yida Xue, Yijun Chen, Mingjun Mao, Ruobin Zhong, Buqiang Xu, Jizhan Fang, <strong>Haoming Xu</strong>, Tingwei Wu, Yajing Xu, Shumin Deng, Haofen Wang, Huajun Chen, Ningyu Zhang</div>
+      <div class="card-description">A benchmark for long-horizon agent memory grounded in mobile user experiences.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2603.04448">SkillNet: Create, Evaluate, and Connect AI Skills</a></div>
+      <div class="card-meta"><span>arXiv 2026</span></div>
+      <div class="card-authors">Yuan Liang, Ruobin Zhong, <strong>Haoming Xu</strong>, Chen Jiang, Yi Zhong, Runnan Fang, Jia-Chen Gu, Shumin Deng, Yunzhi Yao, Mengru Wang, Shuofei Qiao, Xin Xu, Tongtong Wu, Kun Wang, Yang Liu, Zhen Bi, Jungang Lou, Yuchen Eleanor Jiang, Hangcheng Zhu, Gang Yu, Haiwen Hong, Longtao Huang, Hui Xue, Chenxi Wang, Yijun Wang, Zifei Shan, Xi Chen, Zhaopeng Tu, Feiyu Xiong, Xin Xie, Peng Zhang, Zhengke Gui, Lei Liang, Jun Zhou, Chiyu Wu, Jin Shang, Yu Gong, Junyu Lin, Changliang Xu, Hongjie Deng, Wen Zhang, Keyan Ding, Qiang Zhang, Fei Huang, Ningyu Zhang, Jeff Z. Pan, Guilin Qi, Haofen Wang, Huajun Chen</div>
+      <div class="card-description">An open infrastructure for organizing, evaluating, and reusing AI agent skills.</div>
+    </div>
+  </div>
+</div>
+
 <div class="publication-year">2025</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2410.11779">MLLM Can See? Dynamic Correction Decoding for Hallucination Mitigation</a></div>
+      <div class="card-meta">
+        <span class="card-meta-icons">
+          <a href="https://arxiv.org/abs/2410.11779" class="card-meta-icon" title="Paper"><i class="fas fa-file-pdf"></i></a>
+          <a href="https://github.com/zjunlp/DeCo" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
+        </span>
+        <span>ICLR 2025 Poster</span>
+      </div>
+      <div class="card-authors">Chenxi Wang, Xiang Chen, Ningyu Zhang, Bozhong Tian, <strong>Haoming Xu</strong>, Shumin Deng, Huajun Chen</div>
+      <div class="card-description">A dynamic correction decoding strategy for multimodal large language models to mitigate hallucinations.</div>
+    </div>
+  </div>
+</div>
 
 <div class="publication-card">
   <div class="card-content">
@@ -78,23 +189,6 @@ I welcome collaborations on LLM belief and trustworthy AI. Please contact me at 
       </div>
       <div class="card-authors">Yunzhi Yao, Jiaxin Qin, Ningyu Zhang, <strong>Haoming Xu</strong>, Yuqi Zhu, Zeping Yu, Mengru Wang, Yuqi Tang, Jia-Chen Gu, Shumin Deng, Nanyun Peng, Huajun Chen</div>
       <div class="card-description">Revisiting knowledge editing methods for large language models in the reasoning era.</div>
-    </div>
-  </div>
-</div>
-
-<div class="publication-card">
-  <div class="card-content">
-    <div class="card-body">
-      <div class="card-title"><a href="https://arxiv.org/abs/2510.18866">LightMem: Lightweight and Efficient Memory-Augmented Generation</a></div>
-      <div class="card-meta">
-        <span class="card-meta-icons">
-          <a href="https://arxiv.org/abs/2510.18866" class="card-meta-icon" title="Paper"><i class="fas fa-file-pdf"></i></a>
-          <a href="https://github.com/zjunlp/LightMem" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
-        </span>
-        <span>arXiv 2025</span>
-      </div>
-      <div class="card-authors">Jizhan Fang, Xinle Deng, <strong>Haoming Xu</strong>, Ziyan Jiang, Yuqi Tang, Ziwen Xu, Shumin Deng, Yunzhi Yao, Mengru Wang, Shuofei Qiao, Huajun Chen, Ningyu Zhang</div>
-      <div class="card-description">A lightweight and efficient memory-augmented generation framework for large language models.</div>
     </div>
   </div>
 </div>
@@ -151,23 +245,6 @@ I welcome collaborations on LLM belief and trustworthy AI. Please contact me at 
 </div>
 
 <div class="publication-year">2024</div>
-
-<div class="publication-card">
-  <div class="card-content">
-    <div class="card-body">
-      <div class="card-title"><a href="https://arxiv.org/abs/2410.11779">MLLM Can See? Dynamic Correction Decoding for Hallucination Mitigation</a></div>
-      <div class="card-meta">
-        <span class="card-meta-icons">
-          <a href="https://arxiv.org/abs/2410.11779" class="card-meta-icon" title="Paper"><i class="fas fa-file-pdf"></i></a>
-          <a href="https://github.com/zjunlp/DeCo" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
-        </span>
-        <span>ICLR2025 Poster</span>
-      </div>
-      <div class="card-authors">Chenxi Wang, Xiang Chen, Ningyu Zhang, Bozhong Tian, <strong>Haoming Xu</strong>, Shumin Deng, Huajun Chen</div>
-      <div class="card-description">A dynamic correction decoding strategy for multimodal large language models to mitigate hallucinations.</div>
-    </div>
-  </div>
-</div>
 
 <div class="publication-card">
   <div class="card-content">
