@@ -15,6 +15,8 @@ My research focuses on **LLM Belief** and **Trustworthy Large Language Models** 
 
 I welcome collaborations on LLM belief and trustworthy AI. Please contact me at [haomingxu2003@gmail.com](mailto:haomingxu2003@gmail.com).
 
+Outside of research, I am a big football fan, especially of **Manchester City** and **Pep Guardiola**. Always happy to connect with fellow football fans! ⚽
+
 [View my Chinese CV]({{ '/cv/' | relative_url }}) · [Download PDF]({{ '/files/CV_cn.pdf' | relative_url }})
 
 ---
@@ -22,6 +24,76 @@ I welcome collaborations on LLM belief and trustworthy AI. Please contact me at 
 ## 📝 Publications {#publications}
 
 *You can find my publications on [Google Scholar](https://scholar.google.com.hk/citations?user=I_sHcmgAAAAJ&hl=zh-CN).*
+
+<h3>First-Author Publications</h3>
+
+<div class="publication-year">2026</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2605.30219">When Should Models Change Their Minds? Contextual Belief Management in LLMs</a></div>
+      <div class="card-meta"><span>EMNLP 2026 Main</span></div>
+      <div class="card-authors"><strong>Haoming Xu</strong>, Weihong Xu, Zongrui Li, Mengru Wang, Yunzhi Yao, Chiyu Wu, Jin Shang, Yu Gong, Shumin Deng</div>
+      <div class="card-description">We introduce Contextual Belief Management (CBM) and BeliefTrack to diagnose failures in belief retention, updating, and isolation. Belief-state rewards for reinforcement learning reduce the average failure rate by 70.9%.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2601.05905">Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency</a></div>
+      <div class="card-meta">
+        <span class="card-meta-icons">
+          <a href="https://arxiv.org/abs/2601.05905" class="card-meta-icon" title="arXiv"><i class="fas fa-file-pdf"></i></a>
+          <a href="https://github.com/zjunlp/belief" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
+        </span>
+        <span>ACL 2026 Main</span>
+      </div>
+      <div class="card-authors"><strong>Haoming Xu</strong>, Ningyuan Zhao, Yunzhi Yao, Weihong Xu, Hongru Wang, Xinle Deng, Shumin Deng, Jeff Z. Pan, Huajun Chen, Ningyu Zhang</div>
+      <div class="card-description">We introduce Neighborhood Consistency Belief (NCB) to diagnose fragile beliefs in LLMs and a SAT method that improves robustness by approximately 30%.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-year">2025</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2503.21088">ZJUKLAB at SemEval-2025 Task 4: Unlearning via Model Merging</a></div>
+      <div class="card-meta">
+        <span class="card-meta-icons">
+          <a href="https://arxiv.org/abs/2503.21088" class="card-meta-icon" title="Paper"><i class="fas fa-file-pdf"></i></a>
+          <a href="https://github.com/zjunlp/unlearn/tree/main/semeval25" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
+        </span>
+        <span>ACL2025 Workshop - SemEval</span>
+      </div>
+      <div class="card-authors"><strong>Haoming Xu</strong>, Shuxun Wang, Yanqiu Zhao, Yi Zhong, Ziyan Jiang, Ningyuan Zhao, Shumin Deng, Huajun Chen, Ningyu Zhang</div>
+      <div class="card-description">We propose an unlearning approach via model merging for SemEval-2025 Task 4. We achieved an excellent <strong>second-place</strong> finish.</div>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card">
+  <div class="card-content">
+    <div class="card-body">
+      <div class="card-title"><a href="https://arxiv.org/abs/2502.11190">Relearn: Unlearning via Learning for Large Language Models</a></div>
+      <div class="card-meta">
+        <span class="card-meta-icons">
+          <a href="https://arxiv.org/abs/2502.11190" class="card-meta-icon" title="Paper"><i class="fas fa-file-pdf"></i></a>
+          <a href="https://github.com/zjunlp/unlearn" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
+        </span>
+        <span>ACL2025 Main Poster</span>
+      </div>
+      <div class="card-authors"><strong>Haoming Xu</strong>, Ningyuan Zhao, Liming Yang, Sendong Zhao, Shumin Deng, Mengru Wang, Bryan Hooi, Nay Oo, Huajun Chen, Ningyu Zhang</div>
+      <div class="card-description">A novel framework for machine unlearning in large language models through a learning-based approach.</div>
+    </div>
+  </div>
+</div>
+
+<h3>Co-Authored Publications</h3>
 
 <div class="publication-year">2026</div>
 
@@ -45,38 +117,10 @@ I welcome collaborations on LLM belief and trustworthy AI. Please contact me at 
 <div class="publication-card">
   <div class="card-content">
     <div class="card-body">
-      <div class="card-title"><a href="https://arxiv.org/abs/2605.30219">When Should Models Change Their Minds? Contextual Belief Management in LLMs</a></div>
-      <div class="card-meta"><span>EMNLP 2026 Main</span></div>
-      <div class="card-authors"><strong>Haoming Xu</strong>, Weihong Xu, Zongrui Li, Mengru Wang, Yunzhi Yao, Chiyu Wu, Jin Shang, Yu Gong, Shumin Deng</div>
-      <div class="card-description">We introduce Contextual Belief Management (CBM) and BeliefTrack to diagnose failures in belief retention, updating, and isolation. Belief-state rewards for reinforcement learning reduce the average failure rate by 70.9%.</div>
-    </div>
-  </div>
-</div>
-
-<div class="publication-card">
-  <div class="card-content">
-    <div class="card-body">
       <div class="card-title"><a href="https://www.nature.com/articles/s42256-026-01276-y">Towards Principled Knowledge Editing Methods for Large Language Model Reasoning</a></div>
       <div class="card-meta"><span>Nature Machine Intelligence (NMI), 2026</span></div>
       <div class="card-authors">Ningyu Zhang, Yunzhi Yao, Jiaxin Qin, <strong>Haoming Xu</strong>, Yuqi Zhu, Zeping Yu, Mengru Wang, Yuqi Tang, Jia-Chen Gu, Shumin Deng, Huajun Chen</div>
       <div class="card-description">A systematic analysis of the challenges and limitations of knowledge editing for reasoning models, with directions for principled methods that address reasoning capabilities.</div>
-    </div>
-  </div>
-</div>
-
-<div class="publication-card">
-  <div class="card-content">
-    <div class="card-body">
-      <div class="card-title"><a href="https://arxiv.org/abs/2601.05905">Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency</a></div>
-      <div class="card-meta">
-        <span class="card-meta-icons">
-          <a href="https://arxiv.org/abs/2601.05905" class="card-meta-icon" title="arXiv"><i class="fas fa-file-pdf"></i></a>
-          <a href="https://github.com/zjunlp/belief" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
-        </span>
-        <span>ACL 2026 Main</span>
-      </div>
-      <div class="card-authors"><strong>Haoming Xu</strong>, Ningyuan Zhao, Yunzhi Yao, Weihong Xu, Hongru Wang, Xinle Deng, Shumin Deng, Jeff Z. Pan, Huajun Chen, Ningyu Zhang</div>
-      <div class="card-description">We introduce Neighborhood Consistency Belief (NCB) to diagnose fragile beliefs in LLMs and a SAT method that improves robustness by approximately 30%.</div>
     </div>
   </div>
 </div>
@@ -206,40 +250,6 @@ I welcome collaborations on LLM belief and trustworthy AI. Please contact me at 
       </div>
       <div class="card-authors">Ziwen Xu, Shuxun Wang, Kewei Xu, <strong>Haoming Xu</strong>, Mengru Wang, Xinle Deng, Yunzhi Yao, Guozhou Zheng, Huajun Chen, Ningyu Zhang</div>
       <div class="card-description">An easy-to-use steering framework for editing large language models with improved performance.</div>
-    </div>
-  </div>
-</div>
-
-<div class="publication-card">
-  <div class="card-content">
-    <div class="card-body">
-      <div class="card-title"><a href="https://arxiv.org/abs/2503.21088">ZJUKLAB at SemEval-2025 Task 4: Unlearning via Model Merging</a></div>
-      <div class="card-meta">
-        <span class="card-meta-icons">
-          <a href="https://arxiv.org/abs/2503.21088" class="card-meta-icon" title="Paper"><i class="fas fa-file-pdf"></i></a>
-          <a href="https://github.com/zjunlp/unlearn/tree/main/semeval25" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
-        </span>
-        <span>ACL2025 Workshop - SemEval</span>
-      </div>
-      <div class="card-authors"><strong>Haoming Xu</strong>, Shuxun Wang, Yanqiu Zhao, Yi Zhong, Ziyan Jiang, Ningyuan Zhao, Shumin Deng, Huajun Chen, Ningyu Zhang</div>
-      <div class="card-description">We propose an unlearning approach via model merging for SemEval-2025 Task 4. We achieved an excellent <strong>second-place</strong> finish.</div>
-    </div>
-  </div>
-</div>
-
-<div class="publication-card">
-  <div class="card-content">
-    <div class="card-body">
-      <div class="card-title"><a href="https://arxiv.org/abs/2502.11190">Relearn: Unlearning via Learning for Large Language Models</a></div>
-      <div class="card-meta">
-        <span class="card-meta-icons">
-          <a href="https://arxiv.org/abs/2502.11190" class="card-meta-icon" title="Paper"><i class="fas fa-file-pdf"></i></a>
-          <a href="https://github.com/zjunlp/unlearn" class="card-meta-icon" title="Code"><i class="fab fa-github"></i></a>
-        </span>
-        <span>ACL2025 Main Poster</span>
-      </div>
-      <div class="card-authors"><strong>Haoming Xu</strong>, Ningyuan Zhao, Liming Yang, Sendong Zhao, Shumin Deng, Mengru Wang, Bryan Hooi, Nay Oo, Huajun Chen, Ningyu Zhang</div>
-      <div class="card-description">A novel framework for machine unlearning in large language models through a learning-based approach.</div>
     </div>
   </div>
 </div>
