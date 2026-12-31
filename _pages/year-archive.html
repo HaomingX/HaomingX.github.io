@@ -10,7 +10,12 @@ redirect_from:
 <h2 class="archive__subtitle">Talks</h2>
 
 <div class="publication-card">
-  <div class="card-content"><div class="card-body">
+  <div class="card-content">
+    <a class="publication-figure" href="https://www.bilibili.com/video/BV18dNszSER6/">
+      <img src="{{ '/images/blog-talk/relearn-talk.webp' | relative_url }}" alt="NICE ICML & ACL 2025 special sharing event cover" loading="lazy" decoding="async" />
+      <span class="publication-figure-caption">Event cover</span>
+    </a>
+    <div class="card-body">
     <div class="card-title"><a href="https://www.bilibili.com/video/BV18dNszSER6/">Relearn: Unlearning via Learning for Large Language Models</a></div>
     <div class="card-meta">Research Talk · Chinese</div>
     <div class="card-description">Paper presentation by Haoming Xu (徐浩铭). <a href="https://www.bilibili.com/video/BV18dNszSER6/"><i class="fas fa-video"></i> Watch on Bilibili</a> · <a href="https://arxiv.org/abs/2502.11190">Paper</a></div>
@@ -18,7 +23,12 @@ redirect_from:
 </div>
 
 <div class="publication-card">
-  <div class="card-content"><div class="card-body">
+  <div class="card-content">
+    <a class="publication-figure" href="https://www.bilibili.com/video/BV1xJVS6SE2f/">
+      <img src="{{ '/images/blog-talk/reliability-talk.webp' | relative_url }}" alt="MLNLP academic seminar 39 event poster" loading="lazy" decoding="async" />
+      <span class="publication-figure-caption">Event cover</span>
+    </a>
+    <div class="card-body">
     <div class="card-title"><a href="https://www.bilibili.com/video/BV1xJVS6SE2f/">From Correctness to Reliability (从正确性到可靠性)</a></div>
     <div class="card-meta">Research Talk · Chinese</div>
     <div class="card-description">Presentation by Haoming Xu on the reliability of large language models. <a href="https://www.bilibili.com/video/BV1xJVS6SE2f/"><i class="fas fa-video"></i> Watch on Bilibili</a></div>
@@ -26,7 +36,12 @@ redirect_from:
 </div>
 
 <div class="publication-card">
-  <div class="card-content"><div class="card-body">
+  <div class="card-content">
+    <a class="publication-figure" href="https://mp.weixin.qq.com/s/4OL-UN-9MOypqBwDmC-cxw">
+      <img src="{{ '/images/publications/cbm.webp' | relative_url }}" alt="Related research figure: Contextual Belief Management" loading="lazy" decoding="async" />
+      <span class="publication-figure-caption">Related research figure</span>
+    </a>
+    <div class="card-body">
     <div class="card-title"><a href="https://mp.weixin.qq.com/s/4OL-UN-9MOypqBwDmC-cxw">Belief in Large Language Models (大模型信念)</a></div>
     <div class="card-meta">Research Talk · Chinese</div>
     <div class="card-description">A research presentation on belief-related papers by Haoming Xu. <a href="https://mp.weixin.qq.com/s/4OL-UN-9MOypqBwDmC-cxw"><i class="fab fa-weixin"></i> Event article</a></div>
@@ -43,5 +58,27 @@ redirect_from:
     <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
     {% capture written_year %}{{ year }}{% endcapture %}
   {% endif %}
-  {% include archive-single.html %}
+  {% if post.thumbnail %}
+    {% assign destination = post.link | default: post.url %}
+    {% unless post.link %}
+      {% assign destination = post.url | relative_url %}
+    {% endunless %}
+    <div class="publication-card">
+      <div class="card-content">
+        <a class="publication-figure" href="{{ destination }}">
+          <img src="{{ post.thumbnail | relative_url }}" alt="{{ post.thumbnail_alt | default: post.title | escape }}" loading="lazy" decoding="async" />
+          <span class="publication-figure-caption">{{ post.thumbnail_caption | default: "Article cover" }}</span>
+        </a>
+        <div class="card-body">
+          <div class="card-title"><a href="{{ destination }}">{{ post.title }}</a></div>
+          <div class="card-meta">{% if post.venue %}{{ post.venue }} · {% endif %}{{ post.date | date: "%B %d, %Y" }}</div>
+          {% if post.authors %}<div class="card-authors">{{ post.authors }}</div>{% endif %}
+          {% if post.excerpt %}<div class="card-description">{{ post.excerpt | strip_html }}</div>{% endif %}
+          {% if post.link %}<div class="card-description"><a href="{{ post.link }}">Read article</a> · <a href="{{ post.url | relative_url }}">Permalink</a></div>{% endif %}
+        </div>
+      </div>
+    </div>
+  {% else %}
+    {% include archive-single.html %}
+  {% endif %}
 {% endfor %}
