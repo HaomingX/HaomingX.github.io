@@ -137,44 +137,127 @@
   margin-top: 1rem;
 }
 
-/* Publication thumbnails: preserve original figure aspect ratios, never crop diagrams. */
+
+/* Publications: compact, two-column academic list. Leave project cards unchanged. */
+.publication-card,
+.publication-card:hover {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--global-border-color, #e3e6e9);
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+  overflow: visible;
+  padding: 0.9rem 0;
+  margin: 0;
+}
+.publication-card {
+  container-type: inline-size;
+}
+.publication-year {
+  color: var(--global-text-color, #333);
+  border-bottom-color: var(--global-border-color, #e0e0e0);
+  margin: 1.25rem 0 0;
+  padding-bottom: 0.35rem;
+}
 .publication-card .card-content {
-  align-items: flex-start;
-  gap: 1.15rem;
+  display: grid;
+  grid-template-columns: minmax(0, 31%) minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
 }
 .publication-card .card-body {
   min-width: 0;
+  overflow-wrap: break-word;
+}
+.publication-card .card-title {
+  font-size: 0.95rem;
+  line-height: 1.35;
+  font-weight: 650;
+  margin: 0 0 0.3rem;
+}
+.publication-card .card-title a {
+  color: var(--global-link-color, #2f7f93);
+}
+.publication-card .card-meta {
+  color: var(--global-text-color, #444);
+  font-weight: 600;
+  font-size: 0.78rem;
+  gap: 0.45rem;
+  margin: 0 0 0.3rem;
+  line-height: 1.4;
+}
+.publication-card .card-meta-icon,
+.publication-card .card-meta-icon i {
+  color: var(--global-link-color, #2f7f93);
+  font-size: 0.78rem;
+}
+.publication-card .card-authors,
+.publication-card .card-description {
+  color: var(--global-text-color, #333);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  margin: 0 0 0.25rem;
+}
+.publication-card .card-description {
+  font-style: normal;
+  opacity: 0.9;
+  margin-bottom: 0;
 }
 .publication-figure {
-  display: flex;
-  flex: 0 0 clamp(176px, 27%, 235px);
+  display: block;
+  width: 100%;
+  max-width: 240px;
   min-width: 0;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.25rem;
+  box-sizing: border-box;
   text-decoration: none !important;
+  align-self: start;
 }
 .publication-figure img {
   display: block;
   width: 100%;
-  height: 142px;
-  padding: 0.35rem;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  padding: 0.25rem;
+  box-sizing: border-box;
   object-fit: contain;
   background: #fff;
-  border: 1px solid #e4e8ec;
-  border-radius: 6px;
-  box-sizing: border-box;
+  border: 1px solid #e0e5ea;
+  border-radius: 4px;
 }
 .publication-figure-caption {
-  font-size: 0.68rem;
-  line-height: 1.2;
-  color: #718096;
+  display: block;
+  margin: 0.2rem 0 0;
+  text-align: center;
+  font-size: 0.65rem;
+  line-height: 1.1;
+  color: var(--global-text-color, #66717d);
+  opacity: 0.75;
 }
 .publication-figure:hover .publication-figure-caption {
   text-decoration: underline;
 }
-@media (max-width: 768px) {
-  .publication-card .card-content { gap: 0.8rem; }
-  .publication-figure { flex: none; width: 100%; max-width: 420px; align-self: center; }
-  .publication-figure img { height: 160px; }
+/* Switch based on the actual content width, not on the full viewport.
+   AcademicPages' sidebar can narrow the content on tablets and laptops. */
+@container (max-width: 520px) {
+  .publication-card .card-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.55rem;
+  }
+  .publication-card .card-body { grid-row: 1; }
+  .publication-figure {
+    grid-row: 2;
+    justify-self: start;
+    width: min(100%, 260px);
+  }
+}
+/* Fallback for narrow screens in browsers without container-query support. */
+@media (max-width: 600px) {
+  .publication-card .card-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.55rem;
+  }
+  .publication-card .card-body { grid-row: 1; }
+  .publication-figure { grid-row: 2; width: min(100%, 260px); }
 }
