@@ -17,8 +17,6 @@ I welcome collaborations on LLM belief and trustworthy AI. Please contact me at 
 
 Outside of research, I am a big football fan, especially of **Manchester City** and **Pep Guardiola**. Always happy to connect with fellow football fans! ⚽
 
-[View my Chinese CV]({{ '/cv/' | relative_url }}) · [Download PDF]({{ '/files/CV_cn.pdf' | relative_url }})
-
 ---
 
 ## 📝 Publications {#publications}
