@@ -163,7 +163,7 @@
 }
 .publication-card .card-content {
   display: grid;
-  grid-template-columns: minmax(0, 31%) minmax(0, 1fr);
+  grid-template-columns: min(31%, 240px) minmax(0, 1fr);
   align-items: start;
   gap: 1rem;
 }
